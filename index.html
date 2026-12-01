@@ -115,6 +115,14 @@
             -webkit-backdrop-filter: blur(14px);
         }
     </style>
+
+    <!-- PWA & PWABuilder Manifest -->
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#001E7A">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Logos TV">
 </head>
 <body class="min-h-screen flex flex-col pb-20 md:pb-6">
 
@@ -1975,3 +1983,36 @@
     </script>
 </body>
 </html>
+```[cite: 6]
+
+---
+
+### 2. Code complet : `manifest.json`
+
+```json
+{
+  "name": "LOGOS TÉLÉVISION — Likasi",
+  "short_name": "Logos TV",
+  "description": "Chaîne de télévision en direct depuis Likasi, Haut-Katanga (RDC) — Votre plaisir.",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060D26",
+  "theme_color": "#001E7A",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
